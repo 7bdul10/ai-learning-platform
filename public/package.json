@@ -1,0 +1,6 @@
+"main": "public/electron.js",
+"scripts": {
+  "dev": "vite",
+  "electron": "electron .",
+  "electron-dev": "concurrently \"npm run dev\" \"wait-on http://localhost:5173 && electron .\""
+}
